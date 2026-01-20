@@ -103,7 +103,7 @@
 			game				"|all_source_engine_paths|../Source SDK Base 2013 Singleplayer/lostcoast/lostcoast_pak.vpk"
 			game				"|all_source_engine_paths|../Portal/portal/portal_sound_vo_english_pak.vpk"
 			game				"|all_source_engine_paths|../Portal/portal/portal_pak.vpk"
-			game				"|all_source_engine_paths|../Source SDK Base 2013 Singleplayer/hl1/hl1_pak.vpk"
+			game				"|all_source_engine_paths|../Half-Life Deathmatch Source Dedicated server/hl1/hl1_pak.vpk"
 
 			// Random files downloaded from gameservers go into a seperate directory, so
 			// that it's easy to keep those files segregated from the official game files
@@ -120,3 +120,4 @@
 		}
 	}
 }
+
